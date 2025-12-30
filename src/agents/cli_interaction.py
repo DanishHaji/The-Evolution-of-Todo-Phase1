@@ -49,7 +49,7 @@ class CLIInteractionAgent:
         Args:
             message: Error message to display
         """
-        print(f"\n❌ Error: {message}\n")
+        print(f"\n[X] Error: {message}\n")
 
     def handle_view(self):
         """Handle the 'view' command to display all tasks.
@@ -91,7 +91,7 @@ class CLIInteractionAgent:
         new_task = self.task_manager.add_task(title_input, description_input)
 
         # Display success message
-        print(f"\n✓ Task created successfully! (ID: {new_task.id})")
+        print(f"\n[OK] Task created successfully! (ID: {new_task.id})")
         print(f"  Title: {new_task.title}")
         print(f"  Description: {new_task.description}\n")
 
